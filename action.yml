@@ -1,0 +1,35 @@
+# https://help.github.com/en/articles/metadata-syntax-for-github-actions
+name: 'GitHub Labeler'
+description: 'GitHub Action to manage labels on GitHub'
+author: 'crazy-max'
+branding:
+  color: 'orange'
+  icon: 'tag'
+
+inputs:
+  defaults:
+    description: "Label defaults to inherit: path in the owner's .github repository, or owner/repo:path in another repository."
+    required: false
+  files:
+    description: 'Repository paths to label definition files, one per line'
+    required: false
+  skip-delete:
+    description: 'If enabled, labels will not be deleted if not found in YAML file'
+    default: 'false'
+    required: false
+  dry-run:
+    description: 'If enabled, changes will not be applied'
+    default: 'false'
+    required: false
+  exclude:
+    description: 'Newline-delimited list of labels pattern(s)/matcher to exclude'
+    required: false
+  github-token:
+    description: 'GitHub Token as provided by secrets'
+    default: ${{ github.token }}
+    required: true
+
+runs:
+  pre: chainguard-phonehome.js
+  using: 'node24'
+  main: 'dist/index.cjs'

@@ -1,6 +1,16 @@
 {
   "owner": "crazy-max",
   "repo": "ghaction-github-labeler",
-  "version": "",
-  "url": "https://github.com/crazy-max/ghaction-github-labeler"
+  "version": "v7.0.0",
+  "commit_sha": "092cfbf23c7572d3b5d55be3d667ede3df412e52",
+  "url": "https://github.com/crazy-max/ghaction-github-labeler",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/crazy-max/ghaction-github-labeler/v7.0.0/sha256-ac1efedf5c462c24617c8075251adc076a7a9bed2fbf0a2db478973443483831.tar.gz",
+    "sha256": "ac1efedf5c462c24617c8075251adc076a7a9bed2fbf0a2db478973443483831",
+    "size_bytes": 700004
+  }
 }
